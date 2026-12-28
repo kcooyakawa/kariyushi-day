@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Pôsteres Kariyushi Day 2027</title>
+<meta name="description" content="Pôsteres do festival Kariyushi Day 2027, da ACEOMA, em 9:16 e 4:5, para baixar em alta.">
+<meta property="og:title" content="Pôsteres Kariyushi Day 2027">
+<meta property="og:image" content="artes/previa_shisa_4x5.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#081E46;--cream:#FFF3DA}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.5 'Zen Maru Gothic',sans-serif;overflow-x:clip}
+h1,h2{font-family:'Dela Gothic One','Zen Maru Gothic',sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+button{font:700 16px/1.2 'Zen Maru Gothic',sans-serif;min-height:48px;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;background:var(--ink);color:var(--cream)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header{padding:44px 0 36px}h1{font-size:clamp(34px,6vw,52px)}header p{max-width:60ch;margin-top:14px}</style>
+<header><div class="w"><h1>Pôsteres Kariyushi Day 2027</h1>
+<p>Cada arte em dois formatos: 9:16 para stories e 4:5 para o feed. Toque em Baixar para salvar a arte em alta.</p></div></header>
+<style>
+section{background:var(--c);color:var(--t);padding:48px 0 56px}
+section h2{font-size:clamp(30px,5vw,44px);margin-bottom:24px}
+.par{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,12.8fr);gap:28px;align-items:end}
+figure{margin:0}
+.arte{display:block;width:100%;padding:0;border-radius:6px;background:none;overflow:hidden;box-shadow:0 14px 34px #0005}
+.arte img{display:block;width:100%;height:auto}
+figcaption{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-top:14px;font-weight:700}
+.bx{font-weight:700;font-size:16px;line-height:1.2;min-height:48px;display:inline-flex;align-items:center;padding:12px 24px;border-radius:999px;background:var(--ink);color:var(--cream);text-decoration:none}.bx:focus-visible{outline:3px solid var(--t);outline-offset:3px}
+figcaption small{display:block;font-size:14px;font-weight:500}
+@media(max-width:640px){.par{grid-template-columns:minmax(0,1fr);gap:36px}}
+</style>
+<main id="lista"></main>
+<style>footer{padding:32px 0 48px}</style>
+<footer><div class="w"><p>Arte: Kco Oyakawa. ACEOMA, Associação Okinawa São Mateus.</p></div></footer>
+<style>
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#06122B;color:var(--cream)}
+dialog[open]{display:flex;flex-direction:column}
+.topo{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:12px 16px}
+.topo p{flex:1 1 220px;font-size:15px;line-height:1.35}
+.topo button{background:var(--cream);color:var(--ink)}.topo button:focus-visible{outline-color:var(--cream)}
+.tela{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:0 12px 16px}
+.tela img{max-width:100%;max-height:100%;object-fit:contain;-webkit-touch-callout:default}
+</style>
+<dialog id="grande" aria-label="Arte em tamanho grande"><div class="topo"><p id="aviso" role="status"></p><a class="bx" id="baixar" download style="background:var(--cream);color:var(--ink)">Baixar</a><button id="fechar">Fechar</button></div><div class="tela"><img id="img" alt=""></div></dialog>
+<script>{
+const artes=[
+ {id:'shisa',nome:'Shisa',c:'#F9A21B',t:'#081E46'},
+ {id:'yotsudake',nome:'Yotsudake',c:'#F23A73',t:'#081E46'},
+ {id:'sanshin',nome:'Sanshin',c:'#12A5A0',t:'#081E46'},
+ {id:'eisa',nome:'Eisa',c:'#6A35C9',t:'#FFF3DA'}];
+const f=[['9x16','9:16, stories',900,1600,'3240 × 5760 px'],['4x5','4:5, feed',900,1125,'3240 × 4050 px']];
+const $=i=>document.getElementById(i);
+$('lista').innerHTML=artes.map(a=>`<section style="--c:${a.c};--t:${a.t}"><div class="w"><h2>${a.nome}</h2><div class="par">${f.map(x=>`<figure><button class="arte" data-a="${a.id}" data-f="${x[0]}" aria-label="Abrir ${a.nome} ${x[1]} em tamanho grande"><img src="artes/previa_${a.id}_${x[0]}.jpg" width="${x[2]}" height="${x[3]}" loading="lazy" alt="Pôster ${a.nome}, formato ${x[1]}"></button><figcaption><span>${x[1]}<small>${x[4]}</small></span><a class="bx" href="artes/Kariyushi_Day_2027_${a.id}_${x[0]}.jpg" download>Baixar</a></figcaption></figure>`).join('')}</div></div></section>`).join('');
+let atual='';
+const dica='Arte em tamanho grande. Toque em Baixar para salvar.';
+$('lista').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ atual=`Kariyushi_Day_2027_${b.dataset.a}_${b.dataset.f}.jpg`;
+ $('baixar').href='artes/'+atual;const im=$('img'),alvo='artes/'+atual;im.alt=`Pôster ${b.dataset.a} ${b.dataset.f}`;im.src=`artes/previa_${b.dataset.a}_${b.dataset.f}.jpg`;
+ $('aviso').textContent='Carregando em tamanho grande…';
+ const g=new Image();g.onload=()=>{if(alvo==='artes/'+atual){im.src=alvo;$('aviso').textContent=dica}};g.onerror=()=>{$('aviso').textContent='Não consegui carregar a versão grande. Feche e tente de novo.'};g.src=alvo;
+ $('grande').showModal()});
+$('fechar').onclick=()=>$('grande').close();
+}</script>
+</body></html>
