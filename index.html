@@ -3,7 +3,7 @@
 <title>Pôsteres Kariyushi Day 2027</title>
 <meta name="description" content="Pôsteres do festival Kariyushi Day 2027, da ACEOMA, em 9:16 e 4:5, para baixar em alta.">
 <meta property="og:title" content="Pôsteres Kariyushi Day 2027">
-<meta property="og:image" content="artes/previa_shisa_4x5.jpg?v=3">
+<meta property="og:image" content="artes/previa_shisa_4x5.jpg?v=4">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
 <style>
@@ -53,12 +53,12 @@ const artes=[
  {id:'eisa',nome:'Eisa',c:'#6A35C9',t:'#FFF3DA'}];
 const f=[['9x16','9:16, stories',900,1600,'3240 × 5760 px'],['4x5','4:5, feed',900,1125,'3240 × 4050 px']];
 const $=i=>document.getElementById(i);
-$('lista').innerHTML=artes.map(a=>`<section style="--c:${a.c};--t:${a.t}"><div class="w"><h2>${a.nome}</h2><div class="par">${f.map(x=>`<figure><button class="arte" data-a="${a.id}" data-f="${x[0]}" aria-label="Abrir ${a.nome} ${x[1]} em tamanho grande"><img src="artes/previa_${a.id}_${x[0]}.jpg?v=3" width="${x[2]}" height="${x[3]}" loading="lazy" alt="Pôster ${a.nome}, formato ${x[1]}"></button><figcaption><span>${x[1]}<small>${x[4]}</small></span><a class="bx" href="artes/Kariyushi_Day_2027_${a.id}_${x[0]}.jpg?v=3" download>Baixar</a></figcaption></figure>`).join('')}</div></div></section>`).join('');
+$('lista').innerHTML=artes.map(a=>`<section style="--c:${a.c};--t:${a.t}"><div class="w"><h2>${a.nome}</h2><div class="par">${f.map(x=>`<figure><button class="arte" data-a="${a.id}" data-f="${x[0]}" aria-label="Abrir ${a.nome} ${x[1]} em tamanho grande"><img src="artes/previa_${a.id}_${x[0]}.jpg?v=4" width="${x[2]}" height="${x[3]}" loading="lazy" alt="Pôster ${a.nome}, formato ${x[1]}"></button><figcaption><span>${x[1]}<small>${x[4]}</small></span><a class="bx" href="artes/Kariyushi_Day_2027_${a.id}_${x[0]}.jpg?v=4" download>Baixar</a></figcaption></figure>`).join('')}</div></div></section>`).join('');
 let atual='';
 const dica='Arte em tamanho grande. Toque em Baixar para salvar.';
 $('lista').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- atual=`Kariyushi_Day_2027_${b.dataset.a}_${b.dataset.f}.jpg?v=3`;
- $('baixar').href='artes/'+atual;const im=$('img'),alvo='artes/'+atual;im.alt=`Pôster ${b.dataset.a} ${b.dataset.f}`;im.src=`artes/previa_${b.dataset.a}_${b.dataset.f}.jpg?v=3`;
+ atual=`Kariyushi_Day_2027_${b.dataset.a}_${b.dataset.f}.jpg?v=4`;
+ $('baixar').href='artes/'+atual;const im=$('img'),alvo='artes/'+atual;im.alt=`Pôster ${b.dataset.a} ${b.dataset.f}`;im.src=`artes/previa_${b.dataset.a}_${b.dataset.f}.jpg?v=4`;
  $('aviso').textContent='Carregando em tamanho grande…';
  const g=new Image();g.onload=()=>{if(alvo==='artes/'+atual){im.src=alvo;$('aviso').textContent=dica}};g.onerror=()=>{$('aviso').textContent='Não consegui carregar a versão grande. Feche e tente de novo.'};g.src=alvo;
  $('grande').showModal()});
